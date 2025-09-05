@@ -1,0 +1,29 @@
+/* Basic Styling */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 50px;
+  }
+  
+  /* Box */
+  .box {
+    width: 100px;
+    height: 100px;
+    background-color: steelblue;
+    margin: 20px auto;
+    border-radius: 10px;
+    transition: width 1s ease, height 1s ease, background-color 0.5s ease;
+  }
+  
+  /* Animated class (triggered by JS) */
+  .animate {
+    animation: bounce 1s ease-in-out 3;
+  }
+  
+  /* Keyframes */
+  @keyframes bounce {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(-50px); }
+    100% { transform: translateY(0); }
+  }
+  
